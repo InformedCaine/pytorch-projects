@@ -2,3 +2,4 @@ venv/
 __pycache__
 data/*
 !data/data_loader.py 
+models/
